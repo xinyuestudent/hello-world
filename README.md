@@ -1,2 +1,41 @@
-# hello-world
-just another repository
+# 倒计时小工具（Windows 桌面）
+
+这是一个用 **Python + Tkinter** 写的倒计时工具，可直接在 Windows 桌面运行。
+
+## 功能
+
+- 输入倒计时名称（例如：考试、生日、旅游）
+- 输入开始倒计时的日期：年 / 月 / 日
+- 开始 / 暂停 / 重置
+- 显示剩余：天 + 时:分:秒
+- 最后 10 秒红色提醒
+- 结束后弹窗提示并响铃
+
+## 运行方式
+
+### 方式 1：直接用 Python 运行
+
+```bash
+python countdown_timer.py
+```
+
+### 方式 2：双击批处理（Windows）
+
+双击项目里的 `run_timer.bat` 即可启动。
+
+## 环境要求
+
+- Windows
+- Python 3.8+
+- Tkinter（通常随 Python 自带）
+
+## 打包成 exe（可选）
+
+如果你想变成单文件可执行程序：
+
+```bash
+pip install pyinstaller
+pyinstaller -F -w countdown_timer.py -n CountdownTimer
+```
+
+打包后在 `dist/CountdownTimer.exe`。
